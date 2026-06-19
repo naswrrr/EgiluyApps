@@ -19,6 +19,7 @@ import com.example.egiluyapps.Home.pertemuan_5.FifthActivity  // Import baru
 import com.example.egiluyapps.Home.pertemuan_7.SeventhActivity
 import com.example.egiluyapps.Home.pertemuan_9.NinthActivity
 import com.example.egiluyapps.Home.pertemuan_10.TenthActivity
+import com.example.egiluyapps.Home.pertemuan_13.ThirteenthActivity
 import com.example.egiluyapps.Home.photo.PhotoAdapter
 import com.example.egiluyapps.data.api.CatFactApiClient
 import com.example.egiluyapps.data.api.PhotoApiClient
@@ -90,6 +91,12 @@ class HomeFragment : Fragment() {
         // --- NAVIGASI KE PERTEMUAN 10 ---
         binding.btnToTenth.setOnClickListener {
             val intent = Intent(requireContext(), TenthActivity::class.java)
+            startActivity(intent)
+        }
+
+        // --- NAVIGASI KE PERTEMUAN 13 ---
+        binding.btnToThirteenth.setOnClickListener {
+            val intent = Intent(requireContext(), ThirteenthActivity::class.java)
             startActivity(intent)
         }
 
